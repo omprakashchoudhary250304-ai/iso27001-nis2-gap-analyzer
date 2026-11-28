@@ -1,0 +1,82 @@
+[
+  {
+    "id": "A.5.1",
+    "domain": "Organizational Controls",
+    "title": "Policies for Information Security",
+    "nis2_article": "Art. 21(2)(a) Risk analysis & information system security policies",
+    "weight": 3,
+    "remediation": "Draft, approve, and annually review an executive-sponsored Information Security Policy."
+  },
+  {
+    "id": "A.5.15",
+    "domain": "Access & Identity",
+    "title": "Access Control & Least Privilege",
+    "nis2_article": "Art. 21(2)(i) Human resources security, access control policies and asset management",
+    "weight": 3,
+    "remediation": "Enforce RBAC and quarterly access reviews across critical applications and Active Directory."
+  },
+  {
+    "id": "A.5.24",
+    "domain": "Incident Management",
+    "title": "Information Security Incident Management Planning",
+    "nis2_article": "Art. 21(2)(b) & Art. 23 Incident handling and 24h/72h CSIRT reporting",
+    "weight": 3,
+    "remediation": "Establish an Incident Response Plan with 24h early-warning and 72h notification playbooks."
+  },
+  {
+    "id": "A.5.30",
+    "domain": "Business Continuity",
+    "title": "ICT Readiness for Business Continuity",
+    "nis2_article": "Art. 21(2)(c) Business continuity, backup management and disaster recovery",
+    "weight": 3,
+    "remediation": "Implement immutable 3-2-1 backups and test disaster recovery restoration quarterly."
+  },
+  {
+    "id": "A.5.21",
+    "domain": "Supply Chain",
+    "title": "Managing Information Security in ICT Supply Chain",
+    "nis2_article": "Art. 21(2)(d) Supply chain security including vendor relationships",
+    "weight": 2,
+    "remediation": "Introduce vendor security questionnaires and contractual breach notification clauses."
+  },
+  {
+    "id": "A.8.5",
+    "domain": "Access & Identity",
+    "title": "Secure Authentication (MFA)",
+    "nis2_article": "Art. 21(2)(j) Multi-factor authentication and secured communications",
+    "weight": 3,
+    "remediation": "Mandate phishing-resistant MFA for all remote access, VPN, email, and privileged accounts."
+  },
+  {
+    "id": "A.8.8",
+    "domain": "Technical Security",
+    "title": "Management of Technical Vulnerabilities",
+    "nis2_article": "Art. 21(2)(e) Security in network acquisition, development and vulnerability handling",
+    "weight": 3,
+    "remediation": "Run authenticated vulnerability scans monthly and patch critical CVEs within 7 days."
+  },
+  {
+    "id": "A.8.15",
+    "domain": "Monitoring & Logging",
+    "title": "Security Event Logging",
+    "nis2_article": "Art. 21(2)(b) Detection and incident handling",
+    "weight": 2,
+    "remediation": "Centralize authentication, firewall, and endpoint logs in a SIEM with 180+ day retention."
+  },
+  {
+    "id": "A.8.24",
+    "domain": "Cryptography",
+    "title": "Use of Cryptography",
+    "nis2_article": "Art. 21(2)(h) Policies and procedures regarding the use of cryptography and encryption",
+    "weight": 2,
+    "remediation": "Enforce TLS 1.2+/1.3 in transit, AES-256 at rest, and deprecate legacy protocols (FTP, Telnet)."
+  },
+  {
+    "id": "A.6.3",
+    "domain": "People & Governance",
+    "title": "Information Security Awareness, Education and Training",
+    "nis2_article": "Art. 21(2)(g) Basic cyber hygiene practices and cybersecurity training",
+    "weight": 2,
+    "remediation": "Deliver mandatory role-based security awareness training and quarterly phishing simulations."
+  }
+]
